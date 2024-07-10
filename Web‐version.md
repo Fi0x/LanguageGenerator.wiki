@@ -10,4 +10,11 @@ To run the application, you need the .war-file of it. If you don't have a versio
 
 If you have already built the .war-file, but need to adjust some properties to work with your [database](https://github.com/Fi0x/LanguageGenerator/wiki/Database), you can create an external [application.properties](https://github.com/Fi0x/LanguageGenerator/wiki/Configure-application.properties)-file.
 
-## Create docker-file
+## Create docker-image
+If you want to run the application within a docker-container, you can create a docker-image with `docker build --tag=language-generator:latest .`. Make sure, that you generated the .war-file before this command.
+
+# Run the application
+## Run .war-file
+
+## Run docker-image
+If you have created a docker-image of the application, you can run it with `docker run -p8573:2345 language-generator:latest`.
