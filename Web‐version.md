@@ -1,6 +1,9 @@
 # Overview
+The web-version is the currently supported one of this tool. It provides a web-ui, that can be accessed through your browser. The user therefore does not need to install anything new on their machine, and can just connect to a server. The only disadvantage of this version is, that the setup is not as automated as the setup for the [standalone-client](https://github.com/Fi0x/LanguageGenerator/wiki/Client-version).
 
 # Setup
+Before running the application, you need to have a [database](https://github.com/Fi0x/LanguageGenerator/wiki/Database) ready, where the web-server can connect to.
+
 ## Create .war-file
 To run the application, you need the .war-file of it. If you don't have a version of it, or want to use a modified version of the tool, you can build the .war-file yourself.
 
