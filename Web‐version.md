@@ -21,3 +21,5 @@ If you want to run the application within a docker-container, you can create a d
 
 ## Run docker-image
 If you have created a docker-image of the application, you can run it with `docker run -p8573:2345 language-generator:latest`.
+
+# Connect to the website
