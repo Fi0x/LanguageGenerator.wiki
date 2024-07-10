@@ -10,7 +10,6 @@ Docker will be used, to host a database, that your web-server can connect to. If
 
 ## Start docker-container
 The container will be used, to host a database for your web-server. You can ignore this step, if you already have a database, that you want to use instead.
-### Initial start of the container
 - To start a container with a mysql database for the first time, run `docker run --name mysql --env MYSQL_DATABASE=languages --env MYSQL_PASSWORD=122 --env MYSQL_ROOT_PASSWORD=1234 --env MYSQL_USER=dummyUser --publish 3306:3306 --restart unless-stopped -v languages-volume:/var/lib/mysql mysql:latest`
   - Container name (`mysql`): The name of the docker-container
   - Environment variables (Those should match the settings in your [application.properties](https://github.com/Fi0x/LanguageGenerator/wiki/Configure-application.properties)-file):
@@ -27,6 +26,7 @@ The container will be used, to host a database for your web-server. You can igno
 ## Initialize the database
 When you use a new database for the first time, you need to add 2 tables manually, since they are not created by the application itself on startup. The tables can be added, by running `src/main/resources/schema.sql`.
 
+# Create and run the web-server
 ## .war-file and properties
 Update the [application.properties](https://github.com/Fi0x/LanguageGenerator/wiki/Configure-application.properties)-file before you build the .war-file, so that the properties match the ones your database has.
 
