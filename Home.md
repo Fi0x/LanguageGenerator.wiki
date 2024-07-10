@@ -15,7 +15,5 @@ need to have a database, that can store and provide the necessary information fo
 to build and set up your web-server, can be found [here](#initial-setup).
 
 ### Standalone-Client (no longer developed)
-To use the client, you can either [build it yourself](https://github.com/Fi0x/LanguageGenerator/wiki/Client-version#build-and-use-the-client) or download the finished build from the
-[github-releases](https://github.com/Fi0x/LanguageGenerator/releases/tag/0.0.1). The client version is no longer
-developed, so keep in mind, that some features might only be available in the web-server-version. It can also happen,
-that some language-files are not compatible between web- and client-versions.
+To use the client, you can either [build it yourself](https://github.com/Fi0x/LanguageGenerator/wiki/Client-version#build-and-use-the-client), or download the finished build from the [github-releases](https://github.com/Fi0x/LanguageGenerator/releases/tag/0.0.1). The client version is no longer
+developed, so keep in mind, that some features might only be available in the web-server-version. It can also happen, that some language-files are not compatible between web- and client-versions.
