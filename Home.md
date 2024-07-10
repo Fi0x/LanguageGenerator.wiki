@@ -7,7 +7,7 @@ This tool is not yet meant to serve as a dictionary. This means, that words can 
 any meaning. What you do with the generated words, is up to you.
 
 ## Usage
-The tool has two versions: a web-server and a standalone client.
+The tool has two versions: a web-server and a [standalone client](https://github.com/Fi0x/LanguageGenerator/wiki/Client-version).
 
 ### Web-server
 The web-server can be used, by cloning this repository and building it with the specific settings you require. You also
